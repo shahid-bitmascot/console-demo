@@ -7,7 +7,7 @@
 
   <ItemGroup>
     <PackageReference Include="Mustachio" Version="2.1.0" />
-    <PackageReference Include="Scriban" Version="2.1.0" />
+    <PackageReference Include="Scriban" Version="6.6.0" />
   </ItemGroup>
 
 </Project>
